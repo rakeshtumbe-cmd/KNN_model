@@ -3,7 +3,7 @@ import pandas as pd
 
 
 def predict_customer_category():
-  model_filename = 'customer_knn_model.pkl'
+  model_filename =''
 
   try:
     # Load the saved pipeline
