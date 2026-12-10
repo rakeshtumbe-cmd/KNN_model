@@ -7,9 +7,8 @@ st.set_page_config(
     page_title="Customer Spending Predictor", page_icon="🛍️", layout="centered"
 )
 
-st.title("🛍️ Customer Spending Category Prediction")
-st.write(
-    "Predict whether a customer belongs to the **Low**, **Medium**, or **High** "
+st.title("Customer Spending Category Prediction")
+st.write("Predict whether a customer belongs to the **Low**, **Medium**, or **High** "
     "Spending Category using a K-Nearest Neighbors (KNN) model."
 )
 
